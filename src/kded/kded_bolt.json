@@ -48,6 +48,7 @@
                 "Name[tr]": "Daniel Vrátil",
                 "Name[ug]": "Daniel Vrátil",
                 "Name[uk]": "Daniel Vrátil",
+                "Name[uz]": "Daniel Vrátil",
                 "Name[zh_CN]": "Daniel Vrátil",
                 "Name[zh_TW]": "Daniel Vrátil"
             }
@@ -98,6 +99,7 @@
         "Description[tr]": "Thunderbolt Aygıt Monitörü",
         "Description[ug]": "Thunderbolt ئۈسكۈنە كۆزەتكۈچ",
         "Description[uk]": "Спостереження за пристроями Thunderbolt",
+        "Description[uz]": "Thunderbolt qurilmalari monitori",
         "Description[zh_CN]": "雷电接口设备监视程序",
         "Description[zh_TW]": "Thunderbolt 裝置監控工具",
         "Icon": "preferences-desktop-thunderbolt",
@@ -150,6 +152,7 @@
         "Name[tr]": "Thunderbolt Aygıt Monitörü",
         "Name[ug]": "Thunderbolt ئۈسكۈنە كۆزەتكۈچ",
         "Name[uk]": "Спостереження за пристроями Thunderbolt",
+        "Name[uz]": "Thunderbolt qurilmalari monitori",
         "Name[zh_CN]": "雷电接口设备监视程序",
         "Name[zh_TW]": "Thunderbolt 裝置監控工具",
         "Version": "0.1"
