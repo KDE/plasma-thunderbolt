@@ -36,17 +36,17 @@ msgstr "Statuss:"
 #: ui/DeviceView.qml:69
 #, kde-format
 msgid "Authorized at:"
-msgstr "Autorizēta pie:"
+msgstr "Autorizēta:"
 
 #: ui/DeviceView.qml:74
 #, kde-format
 msgid "Connected at:"
-msgstr "Pievienota pie:"
+msgstr "Pievienota:"
 
 #: ui/DeviceView.qml:79
 #, kde-format
 msgid "Enrolled at:"
-msgstr "Reģistrēta pie:"
+msgstr "Reģistrēta:"
 
 #: ui/DeviceView.qml:83
 #, kde-format
